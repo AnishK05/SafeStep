@@ -240,7 +240,7 @@ const styles = (isDarkTheme: boolean) =>
       opacity: 0.4, // Fade effect for the background
     },
     overlay: {
-      ...StyleSheet.absoluteFillObject,
+      ...StyleSheet.absoluteFill,
       backgroundColor: isDarkTheme ? 'rgba(0, 0, 0, 0.2)' : 'rgba(255, 255, 255, 0.3)',
     },
     cityText: {
